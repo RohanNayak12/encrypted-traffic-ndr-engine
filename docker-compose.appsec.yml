@@ -1,0 +1,19 @@
+services:
+  juiceshop:
+    image: bkimminich/juice-shop:latest
+    container_name: ndr-juiceshop
+    ports:
+      - "3000:3000"
+
+  sniffer:
+    image: alpine:3.21
+    container_name: ndr-sniffer
+    network_mode: "service:juiceshop"
+    depends_on:
+      - juiceshop
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+    volumes:
+      - ./pcaps/appsec:/pcaps
+    command: ["sh", "-c", "apk add --no-cache tcpdump >/dev/null && echo 'Sniffer ready' && tail -f /dev/null"]
