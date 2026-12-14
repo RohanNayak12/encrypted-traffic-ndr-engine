@@ -1,2 +1,4 @@
 FROM jasonish/suricata:latest
 RUN suricata-update --no-reload --no-test
+RUN id -u suricata >/dev/null 2>&1 || useradd -r -u 1001 -s /sbin/nologin suricata
+USER suricata
