@@ -1,0 +1,9 @@
+pcaps/
+logs/
+output/ndr_alerts.jsonl
+__pycache__/
+*.pyc
+.venv/
+ss.bat
+get_pcaps.bat
+inspect_gaps.py

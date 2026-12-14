@@ -1,0 +1,322 @@
+[
+  {
+    "pcap": "benign/ctu-normal-20-https",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "medium",
+    "src": "10.0.2.15",
+    "dest": "161.69.13.21",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts2i020000_cb69c11355cf_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 36,
+      "reasons": [
+        "missing_or_ip_sni",
+        "unseen_ja4_client"
+      ],
+      "validation_status": []
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-113",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "medium",
+    "src": "10.0.2.106",
+    "dest": "31.160.233.212",
+    "dest_port": 80,
+    "evidence": {
+      "connections": 676,
+      "median_iat_sec": 1163.89,
+      "iqr_sec": 243.6,
+      "norm_iqr": 0.2093,
+      "duration_span_sec": 720332.3
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-113",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "medium",
+    "src": "10.0.2.106",
+    "dest": "5.135.28.104",
+    "dest_port": 80,
+    "evidence": {
+      "connections": 313,
+      "median_iat_sec": 1165.43,
+      "iqr_sec": 233.3,
+      "norm_iqr": 0.2002,
+      "duration_span_sec": 208378.6
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-113",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "medium",
+    "src": "10.0.2.106",
+    "dest": "87.236.215.105",
+    "dest_port": 80,
+    "evidence": {
+      "connections": 1026,
+      "median_iat_sec": 1167.75,
+      "iqr_sec": 242.12,
+      "norm_iqr": 0.2073,
+      "duration_span_sec": 1227055.2
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "148.202.223.222",
+    "dest_port": 443,
+    "evidence": {
+      "connections": 52,
+      "median_iat_sec": 901.85,
+      "iqr_sec": 0.12,
+      "norm_iqr": 0.0001,
+      "duration_span_sec": 21667.5
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "200.57.183.176",
+    "dest_port": 443,
+    "evidence": {
+      "connections": 1619,
+      "median_iat_sec": 902.44,
+      "iqr_sec": 0.11,
+      "norm_iqr": 0.0001,
+      "duration_span_sec": 864065.8
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "c2_beaconing",
+    "mitre_technique": "T1071.001",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "46.183.66.210",
+    "dest_port": 443,
+    "evidence": {
+      "connections": 181,
+      "median_iat_sec": 900.38,
+      "iqr_sec": 0.27,
+      "norm_iqr": 0.0003,
+      "duration_span_sec": 74520.3
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "103.23.154.184",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000",
+      "ts2i020000_cb69c11355cf_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 71,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "110.77.142.156",
+    "dest_port": 8143,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 2,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "148.202.223.222",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 25,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "176.53.0.103",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 173,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "181.177.231.245",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 1,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "188.126.116.26",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 49,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "200.57.183.176",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000",
+      "ts2i020000_cb69c11355cf_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 752,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  },
+  {
+    "pcap": "malicious/c2/dridex-botnet-153",
+    "detector": "tls_ja4_anomaly",
+    "mitre_technique": "T1573.002",
+    "severity": "high",
+    "src": "10.0.2.104",
+    "dest": "41.38.18.230",
+    "dest_port": 443,
+    "ja4": [
+      "ts3i060000_691892c2c520_000000000000",
+      "ts3i040000_79bb1f42e07b_000000000000",
+      "ts2i020000_cb69c11355cf_000000000000"
+    ],
+    "sni": [],
+    "evidence": {
+      "tls_sessions": 33,
+      "reasons": [
+        "missing_or_ip_sni",
+        "self_signed_cert",
+        "unseen_ja4_client"
+      ],
+      "validation_status": [
+        "self signed certificate"
+      ]
+    }
+  }
+]

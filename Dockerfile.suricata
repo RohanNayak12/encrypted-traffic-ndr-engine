@@ -1,0 +1,2 @@
+FROM jasonish/suricata:latest
+RUN suricata-update --no-reload --no-test

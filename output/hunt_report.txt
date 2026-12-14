@@ -1,0 +1,20 @@
+=== 1. High-Priority Correlated Threats (Multi-Engine Convergence) ===
+                                  pcap           src              target  engines_triggered                      detectors            mitre_ids  total_alerts
+        malicious/c2/dridex-botnet-153    10.0.2.104  200.57.183.176:443                  2 tls_ja4_anomaly + c2_beaconing T1071.001, T1573.002             2
+        malicious/c2/dridex-botnet-153    10.0.2.104 148.202.223.222:443                  2 tls_ja4_anomaly + c2_beaconing T1573.002, T1071.001             2
+        malicious/c2/dridex-botnet-153    10.0.2.104   46.183.66.210:443                  2 tls_ja4_anomaly + c2_beaconing T1573.002, T1071.001             2
+          malicious/dns_tunnel/dns2tcp  192.168.1.17              hsc.fr                  1                  dns_tunneling            T1071.004             1
+          malicious/dns_tunnel/dnscat2  192.168.1.17         biillpi.com                  1                  dns_tunneling            T1071.004             1
+malicious/dns_tunnel/dns-tunnel-iodine     10.0.2.30          pirate.sea                  1                  dns_tunneling            T1071.004             1
+      malicious/dns_tunnel/dnsextrator 192.168.1.102              hsc.fr                  1                  dns_tunneling            T1071.004             1
+
+=== 2. Top Anomalous JA4 Fingerprints Across Malicious Captures ===
+                          pcap                      ja4_fingerprint  unique_c2_ips  total_tls_sessions
+malicious/c2/dridex-botnet-153 ts3i060000_691892c2c520_000000000000             10              1259.0
+
+=== 3. MITRE ATT&CK Coverage Breakdown ===
+mitre_technique        detector  alert_count  pcaps_matched
+          T1071    suricata_ids         1224              6
+      T1071.001    c2_beaconing            6              2
+      T1071.004   dns_tunneling            4              4
+      T1573.002 tls_ja4_anomaly           10              1
